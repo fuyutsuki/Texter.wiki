@@ -1,3 +1,3 @@
 # Languages
-* 日本語
-* English
+* [日本語](#jp)
+* [English](#en)
